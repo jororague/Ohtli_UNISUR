@@ -31,4 +31,4 @@ Datos sintéticos del Anexo E de P2 V4 (semilla 20261118): 3 tutores, 120 tutora
 
 ## Pruebas
 
-Los escenarios ESC-01 a ESC-09 del Anexo E aparecen en la pantalla de inicio. El protocolo, el registro de ejecución, el script de pruebas automatizadas y las evidencias de P4 están en [`../pruebas`](../pruebas/README.md). Cada pantalla muestra el requerimiento y el incremento al que pertenece (pantallas PT-01 a PT-17 en P3).
+Los escenarios ESC-01 a ESC-09 del Anexo E aparecen en la pantalla de inicio. El protocolo, el registro de ejecución, el script de pruebas automatizadas y las evidencias de P4 están en [`4.2_Evidencias_de_pruebas`](../../4.2_Evidencias_de_pruebas/README.md); el script, en [`../pruebas_automatizadas`](../pruebas_automatizadas/e2e_ohtli.py). Cada pantalla muestra el requerimiento y el incremento al que pertenece (pantallas PT-01 a PT-17 en P3).

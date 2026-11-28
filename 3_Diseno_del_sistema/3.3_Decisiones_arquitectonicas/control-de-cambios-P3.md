@@ -4,7 +4,7 @@ P2 versión 4 se entrega sin modificaciones. Los ajustes siguientes surgieron al
 
 | ID | Elemento de P2 | Cambio en P3 y motivo |
 |---|---|---|
-| CC-01 | RNF-07 | Se cambia de Windows 11 con Python 3 y SQLite a Python 3, Django y PostgreSQL en servidor institucional Linux, solo software libre. SQLite no tiene roles ni RLS y no admite uso concurrente ni desde teléfono ([ADR-06](../adr/ADR-06-cambio-rnf-07.md)). |
+| CC-01 | RNF-07 | Se cambia de Windows 11 con Python 3 y SQLite a Python 3, Django y PostgreSQL en servidor institucional Linux, solo software libre. SQLite no tiene roles ni RLS y no admite uso concurrente ni desde teléfono ([ADR-06](ADR-06-cambio-rnf-07.md)). |
 | CC-02 | Tabla VIII, RNF-09 | La Tabla VIII indica prioridad «Alta»; el Anexo B, el Excel y la sección VIII-F indican «Media», segundo incremento. Rige «Media». |
 | CC-03 | Tabla VIII, RNF-06 | La síntesis dice 5000 registros; se rige por el texto del Anexo B: 500 tutorados y 5000 registros. |
 | CC-04 | Anexo D, folio | Texto(12) → `varchar(13)`: «CAN-AAAA-NNNN» tiene 13 caracteres. |
