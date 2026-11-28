@@ -1,4 +1,4 @@
-# Referencias del artículo científico (versión 3)
+# Referencias del artículo científico (versión 4.1)
 
 Formato IEEE, en orden de aparición, igual que en el artículo. La misma lista en BibTeX está en [`OHTLI_referencias.bib`](OHTLI_referencias.bib).
 

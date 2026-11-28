@@ -37,8 +37,8 @@ Expediente digital del proyecto integrador del **Seminario de Análisis y Diseñ
 | 4.3 Informe de validación | [Informe v1.0 (Word y PDF)](4_Implementacion_y_validacion/4.3_Informe_de_validacion/) |
 | 4.4 Documentación técnica | [Instalación, configuración, ejecución y mantenimiento](4_Implementacion_y_validacion/4.4_Documentacion_tecnica/README.md) |
 | **[5. Artículo científico](5_Articulo_cientifico/)** | |
-| 5.1 Artículo final (PDF) | [OHTLI_Articulo_cientifico_V3.pdf](5_Articulo_cientifico/5.1_Articulo_PDF/) |
-| 5.2 Archivo fuente | [OHTLI_Articulo_cientifico_V3.docx](5_Articulo_cientifico/5.2_Archivo_fuente/) |
+| 5.1 Artículo final (PDF) | [OHTLI_Articulo_cientifico_V4.1.pdf](5_Articulo_cientifico/5.1_Articulo_PDF/) |
+| 5.2 Archivo fuente | [OHTLI_Articulo_cientifico_V4.1.docx](5_Articulo_cientifico/5.2_Archivo_fuente/) |
 | 5.3 Referencias | [Lista IEEE y BibTeX](5_Articulo_cientifico/5.3_Referencias/) |
 
 Versiones vigentes y registro de cambios: [`VERSIONES.md`](VERSIONES.md).
