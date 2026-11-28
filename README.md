@@ -34,7 +34,7 @@ Expediente digital del proyecto integrador del **Seminario de Análisis y Diseñ
 | **[4. Implementación y validación](4_Implementacion_y_validacion/)** | |
 | 4.1 Código fuente | [Prototipo v0.2, versión probada v0.1 y script de pruebas](4_Implementacion_y_validacion/4.1_Codigo_fuente/) |
 | 4.2 Evidencias de pruebas | [Protocolo, registro de ejecución, capturas, resultados y pruebas manuales](4_Implementacion_y_validacion/4.2_Evidencias_de_pruebas/) |
-| 4.3 Informe de validación | [Informe v1.0 (Word y PDF)](4_Implementacion_y_validacion/4.3_Informe_de_validacion/) |
+| 4.3 Informe de validación | [Informe v1.1 (Word y PDF)](4_Implementacion_y_validacion/4.3_Informe_de_validacion/) |
 | 4.4 Documentación técnica | [Instalación, configuración, ejecución y mantenimiento](4_Implementacion_y_validacion/4.4_Documentacion_tecnica/README.md) |
 | **[5. Artículo científico](5_Articulo_cientifico/)** | |
 | 5.1 Artículo final (PDF) | [OHTLI_Articulo_cientifico_V4.1.pdf](5_Articulo_cientifico/5.1_Articulo_PDF/) |
