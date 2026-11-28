@@ -4,101 +4,75 @@
 
 OHTLI es un sistema de información para el **seguimiento tutorial y la canalización** de estudiantes del Instituto Tecnológico Superior de Coatzacoalcos (ITESCO). Complementa, sin sustituirlo, al Sistema de Gestión Escolar Administrativa (SIGEA): el módulo de tutoría de SIGEA tiene nueve opciones, de las cuales solo dos están desarrolladas, y no contempla el seguimiento de las canalizaciones de los tutorados hacia el área de psicología y otras áreas de apoyo.
 
-Proyecto integrador del **Seminario de Análisis y Diseño de Sistemas**, Doctorado en Sistemas Computacionales, Universidad del Sur (UNISUR).
+Expediente digital del proyecto integrador del **Seminario de Análisis y Diseño de Sistemas**, Doctorado en Sistemas Computacionales, Universidad del Sur (UNISUR).
 
 | | |
 |---|---|
 | **Equipo** | Patricia Guadalupe Gamboa Rodríguez · José Roberto Ramírez Guerrero · Luis Alberto Robles Anastasio |
 | **Asesor académico** | Dr. José Alejandro Concha Uicab |
-| **Estado** | P1, P2 y P3 entregados · P4 (prototipo v0.2, pruebas y artículo científico) entregado como Actividad 4 |
+| **Estado** | Proyecto final: expediente digital, artículo científico y video de la exposición |
+| **Video** | [Exposición del proyecto (YouTube)](VIDEO.md) |
 
-> **Alcance.** OHTLI se entrega como **diseño** (P3) y como **prototipo navegable** (P4). No es un sistema construido ni en operación. Todos los datos del repositorio son **sintéticos** (números de control con prefijo `SIN`) y no corresponden a personas reales.
+> **Alcance.** OHTLI se entrega como **diseño** (P3) y como **prototipo navegable** (P4). No es un sistema construido ni en operación. Todos los datos de prueba son **sintéticos** (números de control con prefijo `SIN`) y no corresponden a personas reales.
 
-## Entregables
+## Expediente digital
 
-| Etapa | Contenido | Ubicación |
-|---|---|---|
-| P1 | Fundamentación y delimitación del problema (versión 2) | Se integra con el expediente del proyecto final |
-| P2 | Especificación de requerimientos, versión 4: 15 RF, 9 RNF, 5 restricciones y 9 reglas de negocio | [`docs/P2/`](docs/P2/) |
-| P3 | Diseño integral de la solución, en formato IEEE | [`docs/P3/`](docs/P3/) |
-| P4 | Implementación, validación y artículo científico (Actividad 4) | [`prototipo/`](prototipo/), [`pruebas/`](pruebas/), [`docs/P4/`](docs/P4/) |
-
-## Actividad 4: dónde está cada punto de P4
-
-| Punto de la estructura obligatoria | Dónde está |
+| Carpeta | Contenido |
 |---|---|
-| 1. Implementación: código fuente, dependencias y componentes | [`prototipo/index.html`](prototipo/index.html): HTML y JavaScript, sin dependencias; la lógica del dominio es un módulo separado de la interfaz. Versión probada: [`prototipo/versiones/`](prototipo/versiones/) y etiqueta [`v0.1-pruebas`](https://github.com/jororague/Ohtli_UNISUR/releases/tag/v0.1-pruebas) |
-| 2. Documentación de ejecución | Sección [Cómo ejecutar](#cómo-ejecutar) y [`prototipo/README.md`](prototipo/README.md) |
-| 3. Pruebas: casos, condiciones, resultados esperados y observados | [`pruebas/OHTLI_P4_Protocolo_pruebas_v1.docx`](pruebas/) (32 pruebas en 5 bloques) y [`pruebas/OHTLI_P4_Registro_pruebas_v2.xlsx`](pruebas/) |
-| 4. Evidencias reproducibles | [`pruebas/evidencias/`](pruebas/evidencias/): capturas y `resultados.json` de la corrida v0.1 y de la regresión v0.2, pruebas manuales y revisión previa; script [`pruebas/e2e_ohtli.py`](pruebas/e2e_ohtli.py) |
-| 5. Evaluación frente a los requerimientos | Artículo, Tablas IV a VI |
-| 6. Análisis crítico | Artículo, sección VI y Tabla VII |
-| 7. Artículo científico con ORCID y CVU | [`docs/P4/OHTLI_Articulo_cientifico_V3.docx`](docs/P4/) |
-| 8. Defensa académica | Video del equipo (entrega del proyecto final) |
+| **[1. Fundamentación](1_Fundamentacion/)** | |
+| 1.1 Protocolo de investigación | [P1, versión 2.0 (PDF)](1_Fundamentacion/1.1_Protocolo_de_investigacion/) |
+| 1.2 Matriz bibliográfica | [Matriz y protocolo de búsqueda (Excel)](1_Fundamentacion/1.2_Matriz_bibliografica/) |
+| **[2. Análisis de requerimientos](2_Analisis_de_requerimientos/)** | |
+| 2.1 Especificación de requerimientos | [P2, versión 4: Word, PDF unido de 46 páginas y anexos B a E](2_Analisis_de_requerimientos/2.1_Especificacion_de_requerimientos/) |
+| 2.2 Instrumentos de recolección | [Anexo A: consentimiento, guía de entrevista, cuestionario, ficha documental y registro de observación](2_Analisis_de_requerimientos/2.2_Instrumentos_de_recoleccion/) |
+| 2.3 Datos anonimizados | [Cuestionario anónimo y conjunto sintético con resultados esperados](2_Analisis_de_requerimientos/2.3_Datos_anonimizados/) |
+| 2.4 Matriz de trazabilidad | [Catálogo de requerimientos y matriz problema–objetivo–evidencia–requerimiento–caso de prueba](2_Analisis_de_requerimientos/2.4_Matriz_de_trazabilidad/) |
+| **[3. Diseño del sistema](3_Diseno_del_sistema/)** | |
+| 3.1 Documento de diseño | [P3, versión 3 (Word y PDF, formato IEEE)](3_Diseno_del_sistema/3.1_Documento_de_diseno/) |
+| 3.2 Modelos editables | [PlantUML de D01 a D08b y diagramas exportados](3_Diseno_del_sistema/3.2_Modelos_editables/) |
+| 3.3 Decisiones arquitectónicas | [ADR-01 a ADR-06 y control de cambios de P3](3_Diseno_del_sistema/3.3_Decisiones_arquitectonicas/) |
+| **[4. Implementación y validación](4_Implementacion_y_validacion/)** | |
+| 4.1 Código fuente | [Prototipo v0.2, versión probada v0.1 y script de pruebas](4_Implementacion_y_validacion/4.1_Codigo_fuente/) |
+| 4.2 Evidencias de pruebas | [Protocolo, registro de ejecución, capturas, resultados y pruebas manuales](4_Implementacion_y_validacion/4.2_Evidencias_de_pruebas/) |
+| 4.3 Informe de validación | [Informe v1.0 (Word y PDF)](4_Implementacion_y_validacion/4.3_Informe_de_validacion/) |
+| 4.4 Documentación técnica | [Instalación, configuración, ejecución y mantenimiento](4_Implementacion_y_validacion/4.4_Documentacion_tecnica/README.md) |
+| **[5. Artículo científico](5_Articulo_cientifico/)** | |
+| 5.1 Artículo final (PDF) | [OHTLI_Articulo_cientifico_V3.pdf](5_Articulo_cientifico/5.1_Articulo_PDF/) |
+| 5.2 Archivo fuente | [OHTLI_Articulo_cientifico_V3.docx](5_Articulo_cientifico/5.2_Archivo_fuente/) |
+| 5.3 Referencias | [Lista IEEE y BibTeX](5_Articulo_cientifico/5.3_Referencias/) |
 
-### Resultados en breve
+Versiones vigentes y registro de cambios: [`VERSIONES.md`](VERSIONES.md).
+
+## Resultados en breve
 
 | | v0.1 | v0.2 (regresión) |
 |---|---|---|
 | Pruebas automatizadas | 26 de 28 (INC-01, INC-02) | 28 de 28 |
 | Revisión documental (bloque E) | 3 de 3 | sin cambios |
 
-Alertas: 4 de 4 con el oráculo · historial: 42 de 42 cambios con usuario y fecha · confidencialidad: ninguna fuga en 8 cuentas · 360 px sin desplazamiento horizontal · incremento mínimo: 19 de 25 elementos verificados. Tiempos de registro (RNF-05): pendiente, no se estima. Detalle en [`pruebas/README.md`](pruebas/README.md).
+Alertas: 4 de 4 con el oráculo · historial: 42 de 42 cambios con usuario y fecha · confidencialidad: ninguna fuga en 8 cuentas · 360 px sin desplazamiento horizontal · incremento mínimo: 19 de 25 elementos verificados. Tiempos de registro (RNF-05): pendiente, no se estima. Detalle en el [informe de validación](4_Implementacion_y_validacion/4.3_Informe_de_validacion/).
 
 ## Cómo ejecutar
 
-**Prototipo.** Descargar [`prototipo/index.html`](prototipo/index.html) y abrirlo en un navegador (se probó en Google Chrome, en computadora y en teléfono). No requiere instalación ni servidor. Antes de cada recorrido, usar **Restablecer datos sintéticos**; la fecha simulada es el 18/11/2026.
+**Prototipo.** Descargar [`index.html`](4_Implementacion_y_validacion/4.1_Codigo_fuente/prototipo/index.html) y abrirlo en un navegador (se probó en Google Chrome, en computadora y en teléfono). No requiere instalación ni servidor. Antes de cada recorrido, usar **Restablecer datos sintéticos**; la fecha simulada es el 18/11/2026.
 
-**Pruebas automatizadas.** Desde la carpeta `pruebas/`:
+**Pruebas automatizadas.** Desde `4_Implementacion_y_validacion/4.1_Codigo_fuente/pruebas_automatizadas/`:
 
 ```bash
 pip install playwright && python -m playwright install chromium
 python e2e_ohtli.py ../prototipo/index.html salida v0.2
 ```
 
-## Estructura del repositorio
-
-```
-.
-├── README.md
-├── docs/
-│   ├── P2/                    Requerimientos V4 y anexos B a E (Excel con datos sintéticos, oráculo y escenarios)
-│   ├── P3/                    Documento de diseño (Word y PDF, formato IEEE)
-│   ├── P4/                    Artículo científico (Word, formato IEEE)
-│   └── control-de-cambios.md  Ajustes de P3 respecto a P2 V4 (CC-01 a CC-14)
-├── diagramas/
-│   ├── src/                   Código PlantUML (.puml) de D01 a D08b
-│   └── export/                Diagramas exportados (se agregan con el expediente)
-├── adr/                       Registros de decisiones arquitectónicas (ADR-01 a ADR-06)
-├── prototipo/                 Prototipo navegable v0.2 (HTML autocontenido) y versión probada v0.1
-└── pruebas/                   Protocolo, registro de ejecución, script y evidencias de P4
-```
-
-## Diagramas de diseño (P3)
-
-| ID | Diagrama | Vista (modelo 4+1) |
-|---|---|---|
-| D01 | [Casos de uso](diagramas/src/D01_casos_de_uso.puml) | Escenarios |
-| D02 | [Clases del dominio](diagramas/src/D02_clases_dominio.puml) | Lógica |
-| D03 | [Máquina de estados de la canalización](diagramas/src/D03_estados_canalizacion.puml) | Lógica |
-| D04 | [Actividad con carriles](diagramas/src/D04_actividad_canalizacion.puml) | Procesos |
-| D05 | [Secuencia: cambio de estado](diagramas/src/D05_secuencia_cambio_estado.puml) | Procesos |
-| D06 | [Componentes](diagramas/src/D06_componentes.puml) | Desarrollo |
-| D07 | [Despliegue](diagramas/src/D07_despliegue.puml) | Física |
-| D08 | [Modelo físico completo](diagramas/src/D08_modelo_fisico.puml) (referencia) | Física |
-| D08a | [Modelo físico, parte 1: usuarios, grupos y seguimiento](diagramas/src/D08a_modelo_fisico_usuarios_seguimiento.puml) | Física |
-| D08b | [Modelo físico, parte 2: canalización y auditoría](diagramas/src/D08b_modelo_fisico_canalizacion_auditoria.puml) | Física |
-
-Los diagramas se compilan con [PlantUML](https://plantuml.com), en el servidor web o con la extensión PlantUML de VS Code (exportar a SVG).
+Más detalle en la [documentación técnica](4_Implementacion_y_validacion/4.4_Documentacion_tecnica/README.md).
 
 ## Decisiones arquitectónicas
 
-Resumen en [`adr/README.md`](adr/README.md). La decisión principal (ADR-01) es construir OHTLI como **aplicación web adaptable con Django y PostgreSQL en un servidor institucional**, elegida entre seis alternativas con siete criterios ponderados (93 % del puntaje). Las reglas críticas se diseñaron para cumplirse en la base de datos además de en la aplicación: control de acceso por roles con seguridad por filas, transiciones validadas contra la tabla de estados y bitácora de solo inserción.
+La decisión principal ([ADR-01](3_Diseno_del_sistema/3.3_Decisiones_arquitectonicas/ADR-01-tecnologia-django-postgresql.md)) es construir OHTLI como **aplicación web adaptable con Django y PostgreSQL en un servidor institucional**, elegida entre seis alternativas con siete criterios ponderados (93 % del puntaje). Las reglas críticas se diseñaron para cumplirse en la base de datos además de en la aplicación: control de acceso por roles con seguridad por filas, transiciones validadas contra la tabla de estados y bitácora de solo inserción. Resumen en [`3.3_Decisiones_arquitectonicas`](3_Diseno_del_sistema/3.3_Decisiones_arquitectonicas/README.md).
 
-## Prototipo navegable
+## Protección de la información
 
-[`prototipo/index.html`](prototipo/index.html) es un modelo navegable construido a partir de D01 a D05, con los datos sintéticos del Anexo E de P2. Se abre en cualquier navegador; incluye ocho cuentas de prueba (tres tutores, dos áreas de apoyo, jefatura, coordinación y administrador) y un botón para restablecer los datos. Ver [`prototipo/README.md`](prototipo/README.md).
+Los datos de prueba son sintéticos y están etiquetados. El cuestionario a tutores fue anónimo y con consentimiento; las notas de la entrevista omiten el nombre de la informante. El expediente no incluye datos personales de estudiantes ni los documentos con datos personales de los integrantes.
 
 ## Uso de inteligencia artificial
 
-Se usó IA generativa como apoyo: Claude (Anthropic) en la redacción de borradores, el código de los diagramas, el prototipo y el script de pruebas; ChatGPT (OpenAI) en una revisión preliminar de la lógica del prototipo. Las decisiones, la validación y la responsabilidad del contenido son del equipo.
+Se usó IA generativa como apoyo: Claude (Anthropic) en la redacción de borradores, el código de los diagramas, el prototipo, el script de pruebas y la compilación del informe de validación; ChatGPT (OpenAI) en una revisión preliminar de la lógica del prototipo. Las decisiones, la validación y la responsabilidad del contenido son del equipo.

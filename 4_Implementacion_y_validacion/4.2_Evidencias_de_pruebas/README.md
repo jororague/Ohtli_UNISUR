@@ -8,7 +8,7 @@ Validación del prototipo navegable de OHTLI frente a los criterios de aceptaci�
 |---|---|
 | `OHTLI_P4_Protocolo_pruebas_v1.docx` | Protocolo: 32 pruebas en 5 bloques, con pasos y resultado esperado |
 | `OHTLI_P4_Registro_pruebas_v2.xlsx` | Registro de ejecución: resultado observado en v0.1 y en la regresión sobre v0.2, incidencias y matriz de acceso |
-| `e2e_ohtli.py` | Script de pruebas automatizadas de interfaz (Python con Playwright) |
+| [`../4.1_Codigo_fuente/pruebas_automatizadas/e2e_ohtli.py`](../4.1_Codigo_fuente/pruebas_automatizadas/e2e_ohtli.py) | Script de pruebas automatizadas de interfaz (Python con Playwright) |
 | `evidencias/automatizadas/corrida_v0.1/` | Capturas y `resultados.json` de la corrida sobre v0.1 |
 | `evidencias/automatizadas/regresion_v0.2/` | Capturas y `resultados.json` de la regresión sobre v0.2 |
 | `evidencias/manuales/` | Pruebas manuales independientes de Luis Robles (teléfono) y Patricia Gamboa (laptop) |
@@ -32,6 +32,8 @@ Por la suspensión de clases del 26/11/2026, el protocolo no pudo ejecutarse com
 D-01 (tiempos de RNF-05) requiere cronometrar a personas y queda pendiente.
 
 ## Reproducir
+
+Desde la carpeta `4.1_Codigo_fuente/pruebas_automatizadas/`:
 
 ```bash
 pip install playwright && python -m playwright install chromium
